@@ -36,8 +36,8 @@ Mzinga 2.0 released core, apps and the Helm chart together as **2.0.0**; from th
 | Line | Status |
 |---|---|
 | **2.x** | Current: features, bug fixes and security fixes |
-| **1.x** | Security fixes only |
-| **0.x** (apps and chart) | No updates. Apps 1.0.0 is apps 0.31.1 renumbered, so moving to 1.0.0 changes nothing |
+| **1.x** | End of support (22 December 2026): no updates, security fixes included. Upgrade to 2.x |
+| **0.x** (apps and chart) | No updates. Upgrade to 2.x |
 
 ## 🤝 Community
 
