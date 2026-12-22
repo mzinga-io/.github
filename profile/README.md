@@ -1,43 +1,44 @@
-**MZinga** is a modern, modular **Content Management System (CMS)** built on top of [Payload CMS](https://payloadcms.com/) version 2, forked by Newesis srl as [Mzinga Core] (https://github.com/mzinga-io/mzinga-core), designed for high extensibility and seamless integration with **MongoDB**, **Redis**, and **RabbitMQ**. Tailored for SaaS and enterprise environments, MZinga provides a scalable, secure, and developer-friendly platform for managing complex applications and workflows.
+**Mzinga** is an open source **Data API platform**: a backend that turns the collections and fields you define into REST and GraphQL APIs, with authentication, access control, an admin panel, real-time updates and event-driven integration through RabbitMQ and webhooks. It serves websites (as a headless CMS), mobile apps, internal tools and integrations from the same API, and is built for SaaS and enterprise environments.
 
-## 🚀 Key Features
+Mzinga started from [Payload CMS](https://payloadcms.com/) version 2: Newesis srl forked it as [Mzinga Core](https://github.com/mzinga-io/mzinga-core) and maintains it independently.
 
-- **Payload-Powered Foundation**
-  Built on Payload CMS for flexible content and data management.
+📖 **Documentation: [docs.mzinga.io](https://docs.mzinga.io)**
 
-- **Database & Messaging Integration**
+## 🚀 Key features
 
-  - **MongoDB** for NoSQL data storage
-  - **Redis** for distributed caching and performance optimization
-  - **RabbitMQ** for asynchronous task orchestration and message-driven workflows
+- **APIs from your data model:** collections become REST and GraphQL APIs, managed in an admin panel.
+- **Custom entities without a release:** new collections are defined in the admin panel or through the API and registered on every instance without a restart.
+- **Access control:** roles and capabilities, per-entity access (closed by default), access rules that restrict access without a release, audit log.
+- **Single sign-on:** OpenID Connect login (Zitadel, Keycloak and other providers), bearer tokens and service accounts; API clients for applications.
+- **Event-driven integration:** event subscriptions to RabbitMQ and HTTP webhooks, CloudEvents envelopes, guaranteed delivery through a transactional outbox.
+- **Real-time updates:** Socket.IO clients receive changes filtered by their own access.
+- **Scheduled tasks**, **cloud file storage** with signed URLs, and **operations** ready for Kubernetes: health probes, structured logs, OpenTelemetry tracing, rolling restarts.
 
-- **Scheduled Tasks**
-  Native support for cron-style jobs to automate operations such as ETL pipelines, email dispatch, or data synchronization.
+## 📦 Repositories
 
-- **Custom Entities**
-  Define and manage dynamic, modular data models without touching core logic.
+| Repository | What it is |
+|---|---|
+| [mzinga-core](https://github.com/mzinga-io/mzinga-core) | The engine: the `mzinga` and `@mzinga/*` npm packages, and the documentation site |
+| [mzinga-apps](https://github.com/mzinga-io/mzinga-apps) | The application to run: container images `ghcr.io/mzinga-io/mzinga-api` and `ghcr.io/mzinga-io/mzinga-backoffice` |
+| [helm-charts](https://github.com/mzinga-io/helm-charts) | The `mzinga` Helm chart to deploy Mzinga on Kubernetes |
+| [mzinga-tools](https://github.com/mzinga-io/mzinga-tools) | Plugins and tools: OpenAPI, Swagger, API docs, RBAC |
 
-- **Advanced Admin Operations**
-  Extendable admin panel to manage users, roles, content, audit logs, batch operations, and data import/export.
+## 🏁 Getting started
 
-- **Security & Observability**
+- **Run it:** [Run Mzinga](https://docs.mzinga.io/run/overview) with Docker Compose or the Helm chart.
+- **Build on it:** the packages are on npm ([`mzinga`](https://www.npmjs.com/package/mzinga)); start from the [documentation](https://docs.mzinga.io).
+- **Upgrade to 2.0:** [Versions and support](https://docs.mzinga.io/upgrading/versions-and-support), then the guide for [running instances](https://docs.mzinga.io/upgrading/upgrading-mzinga-apps-2.0) or for [projects on the packages](https://docs.mzinga.io/upgrading/migrating-to-2.0).
 
-  - Role-based access control (RBAC)
-  - JWT-based authentication
-  - Detailed audit logs
-  - Built-in system metrics, health checks, and structured logging
+## 🗓️ Versions and support
 
-- **High Availability & Scalability**
-  Multi-region, multi-zone deployment support with automated failover and elastic scaling.
+Mzinga 2.0 released core, apps and the Helm chart together as **2.0.0**; from then on they share the major version.
 
-- **Automated Backups**
-  Scheduled backups and recovery points to ensure data integrity and service continuity.
+| Line | Status |
+|---|---|
+| **2.x** | Current: features, bug fixes and security fixes |
+| **1.x** | Security fixes only |
+| **0.x** (apps and chart) | No updates. Apps 1.0.0 is apps 0.31.1 renumbered, so moving to 1.0.0 changes nothing |
 
-- **Built-in Observability**
-  Telemetry and monitoring tools to track system health, performance, and usage in real time.
+## 🤝 Community
 
-## 🧩 Ideal Use Cases
-
-- SaaS platforms with customizable content structures and automation workflows
-- Enterprise applications that require orchestration of distributed services and asynchronous jobs
-- Cloud-native systems requiring high availability, security, and operational insight
+Everything in this organization is open source under OSI-approved licences (MIT, with some plugins under Apache-2.0). Questions and ideas: [GitHub Discussions](https://github.com/mzinga-io/mzinga-core/discussions). Report security issues privately to [contact@mzinga.io](mailto:contact@mzinga.io), as described in each repository's `SECURITY.md`.
