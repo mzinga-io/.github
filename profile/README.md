@@ -7,6 +7,8 @@ Mzinga started from [Payload CMS](https://payloadcms.com/) version 2: Newesis sr
 ## 🚀 Key features
 
 - **APIs from your data model:** collections become REST and GraphQL APIs, managed in an admin panel.
+- **API documentation built in:** every instance describes its API in [OpenAPI](https://docs.mzinga.io/rest-api/openapi), custom entities included, and shows it in Swagger UI in the admin panel.
+- **TypeScript SDK:** [`@mzinga/sdk`](https://docs.mzinga.io/rest-api/sdk) is a typed client that generates the types of your instance.
 - **Custom entities without a release:** new collections are defined in the admin panel or through the API and registered on every instance without a restart.
 - **Access control:** roles and capabilities, per-entity access (closed by default), access rules that restrict access without a release, audit log.
 - **Single sign-on:** OpenID Connect login (Zitadel, Keycloak and other providers), bearer tokens and service accounts; API clients for applications.
@@ -27,6 +29,7 @@ Mzinga started from [Payload CMS](https://payloadcms.com/) version 2: Newesis sr
 
 - **Run it:** [Run Mzinga](https://docs.mzinga.io/run/overview) with Docker Compose or the Helm chart.
 - **Build on it:** the packages are on npm ([`mzinga`](https://www.npmjs.com/package/mzinga)); start from the [documentation](https://docs.mzinga.io).
+- **Connect to it:** use the [TypeScript SDK](https://docs.mzinga.io/rest-api/sdk) ([`@mzinga/sdk`](https://www.npmjs.com/package/@mzinga/sdk)), or import the [OpenAPI description](https://docs.mzinga.io/rest-api/openapi) into the tool you use.
 - **Upgrade to 2.0:** [Versions and support](https://docs.mzinga.io/upgrading/versions-and-support), then the guide for [running instances](https://docs.mzinga.io/upgrading/upgrading-mzinga-apps-2.0) or for [projects on the packages](https://docs.mzinga.io/upgrading/migrating-to-2.0).
 
 ## 🗓️ Versions and support
