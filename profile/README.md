@@ -13,6 +13,7 @@ Mzinga started from [Payload CMS](https://payloadcms.com/) version 2: Newesis sr
 - **Access control:** roles and capabilities, per-entity access (closed by default), access rules that restrict access without a release, audit log.
 - **Single sign-on:** OpenID Connect login (Zitadel, Keycloak and other providers), bearer tokens and service accounts; API clients for applications.
 - **Event-driven integration:** event subscriptions to RabbitMQ and HTTP webhooks, CloudEvents envelopes, guaranteed delivery through a transactional outbox.
+- **Pipelines (preview):** [move and transform data](https://docs.mzinga.io/administration/pipelines) between Mzinga and other systems without code, run by [Kestra](https://kestra.io). Events, schedules, RabbitMQ or Kafka start them; steps transform data, call APIs, loop over lists and ask AI models such as Gemini, OpenAI, Anthropic or your own Ollama. Optional, from Mzinga 2.3.
 - **Real-time updates:** Socket.IO clients receive changes filtered by their own access.
 - **Scheduled tasks**, **cloud file storage** with signed URLs, and **operations** ready for Kubernetes: health probes, structured logs, OpenTelemetry tracing, rolling restarts.
 
@@ -23,6 +24,7 @@ Mzinga started from [Payload CMS](https://payloadcms.com/) version 2: Newesis sr
 | [mzinga-core](https://github.com/mzinga-io/mzinga-core) | The engine: the `mzinga` and `@mzinga/*` npm packages, and the documentation site |
 | [mzinga-apps](https://github.com/mzinga-io/mzinga-apps) | The application to run: container images `ghcr.io/mzinga-io/mzinga-api` and `ghcr.io/mzinga-io/mzinga-backoffice` |
 | [helm-charts](https://github.com/mzinga-io/helm-charts) | The `mzinga` Helm chart to deploy Mzinga on Kubernetes |
+| [mzinga-kestra-plugin](https://github.com/mzinga-io/mzinga-kestra-plugin) | The Kestra image that runs the pipelines, `ghcr.io/mzinga-io/mzinga-kestra`, and its Mzinga plugin |
 | [mzinga-tools](https://github.com/mzinga-io/mzinga-tools) | Plugins and tools: OpenAPI, Swagger, API docs, RBAC |
 
 ## 🏁 Getting started
