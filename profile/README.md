@@ -10,10 +10,11 @@ Mzinga started from [Payload CMS](https://payloadcms.com/) version 2: Newesis sr
 - **API documentation built in:** every instance describes its API in [OpenAPI](https://docs.mzinga.io/rest-api/openapi), custom entities included, and shows it in Swagger UI in the admin panel.
 - **TypeScript SDK:** [`@mzinga/sdk`](https://docs.mzinga.io/rest-api/sdk) is a typed client that generates the types of your instance.
 - **Custom entities without a release:** new collections are defined in the admin panel or through the API and registered on every instance without a restart.
-- **Access control:** roles and capabilities, per-entity access (closed by default), access rules that restrict access without a release, audit log.
+- **Access control:** roles and capabilities, per-entity access (closed by default), access rules that restrict access without a release.
+- **Audit log:** who changed what in every collection, logins and password changes, with an optional output for a SIEM.
 - **Single sign-on:** OpenID Connect login (Zitadel, Keycloak and other providers), bearer tokens and service accounts; API clients for applications.
 - **Event-driven integration:** event subscriptions to RabbitMQ and HTTP webhooks, CloudEvents envelopes, guaranteed delivery through a transactional outbox.
-- **Pipelines (preview):** [move and transform data](https://docs.mzinga.io/administration/pipelines) between Mzinga and other systems without code, run by [Kestra](https://kestra.io). Events, schedules, RabbitMQ or Kafka start them; steps transform data, call APIs, loop over lists and ask AI models such as Gemini, OpenAI, Anthropic or your own Ollama. Optional, from Mzinga 2.3.
+- **Pipelines (preview):** [move and transform data and files](https://docs.mzinga.io/administration/pipelines) between Mzinga and other systems without code, run by [Kestra](https://kestra.io). Events, schedules, RabbitMQ or Kafka start them; steps transform data, call APIs, loop over lists, work with Jira, Azure DevOps, GitLab, GitHub, Slack and Microsoft Teams, read and write files in the storage of AWS, Google Cloud, Azure and Alibaba Cloud, and ask AI models such as Gemini, OpenAI, Anthropic or your own Ollama. Optional, from Mzinga 2.3; work tools, files and cloud storage from 2.4.
 - **Real-time updates:** Socket.IO clients receive changes filtered by their own access.
 - **Scheduled tasks**, **cloud file storage** with signed URLs, and **operations** ready for Kubernetes: health probes, structured logs, OpenTelemetry tracing, rolling restarts.
 
