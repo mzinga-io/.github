@@ -14,7 +14,14 @@ Mzinga started from [Payload CMS](https://payloadcms.com/) version 2: Newesis sr
 - **Audit log:** who changed what in every collection, logins and password changes, with an optional output for a SIEM.
 - **Single sign-on:** OpenID Connect login (Zitadel, Keycloak and other providers), bearer tokens and service accounts; API clients for applications.
 - **Event-driven integration:** event subscriptions to RabbitMQ and HTTP webhooks, CloudEvents envelopes, guaranteed delivery through a transactional outbox.
-- **Pipelines (preview):** [move and transform data and files](https://docs.mzinga.io/administration/pipelines) between Mzinga and other systems without code, run by [Kestra](https://kestra.io). Events, schedules, RabbitMQ or Kafka start them; steps transform data, call APIs, loop over lists, work with Jira, Azure DevOps, GitLab, GitHub, Slack and Microsoft Teams, read and write files in the storage of AWS, Google Cloud, Azure and Alibaba Cloud, and ask AI models such as Gemini, OpenAI, Anthropic or your own Ollama. Optional, from Mzinga 2.3; work tools, files and cloud storage from 2.4.
+- **Pipelines:** [move and transform data and files](https://docs.mzinga.io/administration/pipelines) between Mzinga and other systems without code, run by [Kestra](https://kestra.io). Events, schedules, RabbitMQ or Kafka start them. Optional, from Mzinga 2.3; an official feature from 2.5. Steps can:
+  - transform data, loop over lists and call any HTTP API;
+  - work with Jira, Azure DevOps, GitLab, GitHub, Slack and Microsoft Teams, and with Salesforce, HubSpot, Dynamics 365, ServiceNow and Jira Service Management;
+  - read and write files in the storage of AWS, Google Cloud, Azure and Alibaba Cloud;
+  - query and load data lakes: BigQuery, Athena, MaxCompute, Databricks, Microsoft Fabric and Trino;
+  - translate documents with DeepL or an AI, and ask AI models such as Gemini, OpenAI, Anthropic or your own Ollama.
+- **Contents in several languages,** [each published on its own](https://docs.mzinga.io/administration/publishing-languages), with optional automatic translation.
+- **Help inside the admin panel:** pages with samples for custom entities, access rules, pipelines and the rest of the administration.
 - **Real-time updates:** Socket.IO clients receive changes filtered by their own access.
 - **Scheduled tasks**, **cloud file storage** with signed URLs, and **operations** ready for Kubernetes: health probes, structured logs, OpenTelemetry tracing, rolling restarts.
 
